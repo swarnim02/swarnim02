@@ -1,16 +1,42 @@
-## Hi there 👋
+## Hi, I'm Swarnim 👋
 
-<!--
-**swarnim02/swarnim02** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech (AI & ML) @ Newton School of Technology (ADYPU)  
+💻 Full-Stack Developer | Competitive Programmer  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 About Me
+- Strong foundation in **Data Structures & Algorithms**
+- Codeforces **1273 (Pupil)** | CodeChef **1643 (3⭐)**
+- Experience building **scalable full-stack applications**
+- Active CP mentor & session coordinator
+
+---
+
+### 🛠 Tech Stack
+**Languages:** C++, JavaScript, TypeScript, Python, SQL  
+**Frontend:** React, Next.js, HTML, CSS  
+**Backend:** Node.js, Express  
+**Databases:** MongoDB, PostgreSQL, MySQL  
+**Tools:** Prisma, Git, GitHub, Postman  
+
+---
+
+### 📌 Featured Projects
+- **Algonauts CP Helper** – Full-stack CP analytics & mentor platform  
+- **Hostel Room Allotment System** – Automated allocation with RBAC  
+- **Responsive Bakery Shop** – UI-focused e-commerce site  
+
+---
+
+### 🏆 Competitive Programming
+- Codeforces: 1273 (Pupil)
+- CodeChef: 1643 (3⭐)
+- Regular contest participant & CP mentor
+
+---
+
+### 📫 Connect With Me
+- LinkedIn: <link>
+- GitHub: <link>
+- Codeforces: <link>
